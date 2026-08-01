@@ -1,0 +1,6 @@
+{
+  "name": "Olajiji Fashion Designer",
+  "description": "High-fashion editorial lookbook for Olajiji Fashion Designer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
